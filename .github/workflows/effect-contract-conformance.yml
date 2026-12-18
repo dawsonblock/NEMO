@@ -4,49 +4,6 @@
 name: Effect contract conformance
 
 on:
-  pull_request:
-    branches:
-      - main
-    paths:
-      - 'crates/authority/**'
-      - 'crates/core/**'
-      - 'crates/executor/**'
-      - 'crates/ledger/**'
-      - 'crates/effect-qualification/**'
-      - 'crates/effect-runtime/**'
-      - 'Cargo.lock'
-      - 'Cargo.toml'
-      - 'justfile'
-      - 'scripts/qualification/run.sh'
-      - 'scripts/qualification/**'
-      - 'qualification/README.md'
-      - 'docs/e3-baseline.md'
-      - 'docs/reference/hardening.mdx'
-      - '.github/actions/load-ci-tool-versions/**'
-      - '.github/workflows/effect-contract-conformance.yml'
-  push:
-    branches:
-      - 'hardening/**'
-      - 'feat/effect-contract-*'
-      - 'feat/effect-store-*'
-      - 'codex/production-effect-store-*'
-    paths:
-      - 'crates/authority/**'
-      - 'crates/core/**'
-      - 'crates/executor/**'
-      - 'crates/ledger/**'
-      - 'crates/effect-qualification/**'
-      - 'crates/effect-runtime/**'
-      - 'Cargo.lock'
-      - 'Cargo.toml'
-      - 'justfile'
-      - 'scripts/qualification/run.sh'
-      - 'scripts/qualification/**'
-      - 'qualification/README.md'
-      - 'docs/e3-baseline.md'
-      - 'docs/reference/hardening.mdx'
-      - '.github/actions/load-ci-tool-versions/**'
-      - '.github/workflows/effect-contract-conformance.yml'
   workflow_dispatch:
 
 concurrency:

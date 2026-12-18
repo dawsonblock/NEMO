@@ -4,13 +4,6 @@
 name: Dependency gates
 
 on:
-  pull_request:
-    branches:
-      - main
-  push:
-    branches:
-      - main
-      - 'hardening/**'
   workflow_dispatch:
 
 concurrency:

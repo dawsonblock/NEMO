@@ -4,15 +4,6 @@
 name: Fern Docs
 
 on:
-  push:
-    branches:
-      - main
-      - 'pull-request/**'
-    tags:
-      - '*'
-  pull_request:
-    types:
-      - closed
   workflow_dispatch:
     inputs:
       tag:

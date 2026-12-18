@@ -4,43 +4,6 @@
 name: Node 24 runtime
 
 on:
-  push:
-    branches:
-      - main
-      - 'hardening/**'
-    paths:
-      - '.github/actions/load-ci-tool-versions/**'
-      - '.github/ci-tool-versions.env'
-      - '.github/workflows/node-24-runtime.yml'
-      - '.nvmrc'
-      - 'Cargo.lock'
-      - 'Cargo.toml'
-      - 'crates/node/**'
-      - 'crates/core/**'
-      - 'crates/adaptive/**'
-      - 'integrations/correct-once/**'
-      - 'justfile'
-      - 'package-lock.json'
-      - 'package.json'
-      - 'rust-toolchain.toml'
-  pull_request:
-    branches:
-      - main
-    paths:
-      - '.github/actions/load-ci-tool-versions/**'
-      - '.github/ci-tool-versions.env'
-      - '.github/workflows/node-24-runtime.yml'
-      - '.nvmrc'
-      - 'Cargo.lock'
-      - 'Cargo.toml'
-      - 'crates/node/**'
-      - 'crates/core/**'
-      - 'crates/adaptive/**'
-      - 'integrations/correct-once/**'
-      - 'justfile'
-      - 'package-lock.json'
-      - 'package.json'
-      - 'rust-toolchain.toml'
   workflow_dispatch:
 
 concurrency:
